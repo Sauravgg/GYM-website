@@ -1,34 +1,27 @@
-# Gym Website Template
+# Fitness Club — Gym Website
 
-This is a responsive and animated gym website template designed to showcase fitness services, classes, schedules, pricing packages, and contact information. It features modern design elements, smooth animations, and user-friendly navigation.
+A responsive, single-page gym website built with HTML, CSS, and vanilla JavaScript.
 
-## Features
+## Sections
 
-- Responsive layout for desktop and mobile devices
-- Animated sections using Animate.css and WOW.js
-- Navigation with hamburger menu for mobile
-- Sections for Home, About, Services, Classes, Schedule, Gallery, Pricing, and Contact
-- Contact form with basic input fields
-- Smooth scrolling navigation
-- Integration of Font Awesome icons
+Home, About, Services, Classes, Schedule, Gallery, Pricing, and Contact.
 
-## Technologies Used
+## Frontend improvements
 
-- HTML5
-- CSS3 (including Animate.css)
-- JavaScript (jQuery and WOW.js)
-- Font Awesome for icons
+- Responsive navigation drawer with keyboard support and Escape-to-close.
+- Accessible accordion controls for service details.
+- Smooth in-page navigation with reduced-motion support.
+- Corrected local image paths to match the repository's root-level assets.
+- Contact form validation and a clear demo-only submission message.
 
-## Installation and Usage
+## Run locally
 
-1. Clone or download the repository.
-2. Open `index.html` in any modern web browser.
-3. Customize content and styles as needed.
+Open `index.html` in a modern browser. No build tools are required. The WOW.js animation helper is included in the repository; Google Fonts and Font Awesome are loaded from their CDNs.
 
-## Author
+## Contact form limitation
 
-Powered by Saurav Gupta
+The contact form currently validates input in the browser but does not send or store messages. Add a server-side endpoint or form service before using it to receive real enquiries.
 
-## License
+## Technologies
 
-This project is open source and available under the MIT License.
+HTML5, CSS3, vanilla JavaScript, WOW.js, Animate.css, and Font Awesome.
