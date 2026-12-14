@@ -144,7 +144,7 @@ header .ham-burger.active span:nth-child(2){
 /*Home section*/
 .home{
 	height: 100vh;
-	background-image: url('../images/home.jpg');
+	background-image: url('home.jpg');
 	background-size: cover;
 	padding:15px;
 	-webkit-display: flex;
@@ -939,3 +939,25 @@ flex: 0 0 100%;
   }
 }
 
+
+/* Accessibility and motion preferences */
+:focus-visible {
+  outline: 3px solid #f2c14e;
+  outline-offset: 3px;
+}
+header .nav a:focus-visible,
+header .ham-burger:focus-visible,
+.accordian-container .head:focus-visible {
+  outline-color: #ffffff;
+}
+.accordian-container .body[hidden] {
+  display: none !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
